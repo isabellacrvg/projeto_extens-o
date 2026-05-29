@@ -1,0 +1,7 @@
+{
+  "name": "cardapio",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
