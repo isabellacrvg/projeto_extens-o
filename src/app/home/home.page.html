@@ -1,20 +1,123 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
+<ion-header>
+  <ion-toolbar color="danger">
+
     <ion-title>
-      Blank
+      Cardápio Digital
     </ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button (click)="irParaCarrinho()">
+        <ion-icon name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <div class="grid-produtos">
+
+    <!-- Hambúrguer -->
+    <ion-card>
+      <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg">
+
+      <ion-card-header>
+        <ion-card-title>Hambúrguer Clássico</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h2>R$ 25,90</h2>
+
+        <ion-button
+          expand="block"
+          color="success"
+          (click)="adicionarPedido('Hambúrguer Clássico', 25.90)">
+          Adicionar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- X-Bacon -->
+    <ion-card>
+      <img src="https://images.pexels.com/photos/3219483/pexels-photo-3219483.jpeg">
+
+      <ion-card-header>
+        <ion-card-title>X-Bacon</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h2>R$ 29,90</h2>
+
+        <ion-button
+          expand="block"
+          color="success"
+          (click)="adicionarPedido('X-Bacon', 29.90)">
+          Adicionar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Batata -->
+    <ion-card>
+      <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg">
+
+      <ion-card-header>
+        <ion-card-title>Batata Frita</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h2>R$ 14,90</h2>
+
+        <ion-button
+          expand="block"
+          color="success"
+          (click)="adicionarPedido('Batata Frita', 14.90)">
+          Adicionar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Refrigerante -->
+    <ion-card>
+      <img src="https://images.pexels.com/photos/2775860/pexels-photo-2775860.jpeg">
+
+      <ion-card-header>
+        <ion-card-title>Refrigerante</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h2>R$ 7,00</h2>
+
+        <ion-button
+          expand="block"
+          color="success"
+          (click)="adicionarPedido('Refrigerante', 7.00)">
+          Adicionar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Cachorro-Quente -->
+    <ion-card>
+      <img src="https://images.pexels.com/photos/4518656/pexels-photo-4518656.jpeg">
+
+      <ion-card-header>
+        <ion-card-title>Cachorro-Quente</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <h2>R$ 12,90</h2>
+
+        <ion-button
+          expand="block"
+          color="success"
+          (click)="adicionarPedido('Cachorro-Quente', 12.90)">
+          Adicionar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
   </div>
+
 </ion-content>
